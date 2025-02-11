@@ -1,4 +1,5 @@
 # AI master Wiki - Pace University Capstone Project
+![](file:///Users/ajlahate/Downloads/DALL%C2%B7E%202025-02-11%2000.00.01%20-%20A%20logo%20for%20'AI%20Master',%20a%20project%20focused%20on%20a%20Dungeons%20&%20Dragons-inspired%20novelist%20game.%20The%20design%20should%20blend%20fantasy%20and%20technology,%20featuring%20a%20.webp)
 # Project Description
 ### here we will add project description
 # Team Members
