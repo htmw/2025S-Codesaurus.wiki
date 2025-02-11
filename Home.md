@@ -1,4 +1,4 @@
-# AI master Wiki - Pace University Capstone Project
+# Quest Wiki - Pace University Capstone Project
 # Project Description
 # Team Members
 | Name | University Email | Role |
