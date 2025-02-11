@@ -1,4 +1,59 @@
 # AI master Wiki - Pace University Capstone Project
 # Project Description
-## here we will add project description
+### here we will add project description
 # Team Members
+# Project Design
+## Brainstorming Design
+# Languages and Tools
+## Programming Languages and Frameworks
+## Algorithms
+## Databases
+## Tools
+# AI master Final Application Artifacts
+## Final MVP Demo
+## Application Manuals
+### User Manual
+### Deployment Manual
+### API Documentation
+### AI master Technical Paper
+# CS691 - Spring 2025 Deliverables
+## Presentations (Sprint Reviews)
+### Sprint 0
+### Sprint 1
+### Sprint 2
+### Sprint 3
+## Sprint Burndown Charts and Completed Tasks
+### Sprint 0
+### Sprint 1
+### Sprint 2
+### Sprint 3
+## Sprint Planning
+### Sprint 1
+### Sprint 2
+### Sprint 3
+## Retrospectives
+### Sprint 0
+### Sprint 1
+### Sprint 2
+### Sprint 3
+## Team Working Agreement
+## Diagrams
+# Additional Project Artifacts
+## Product Personas
+## Product User Stories and Acceptance Criteria
+## User Stories and Acceptance Criteria Sprint wise
+### Sprint 1
+### Sprint 2
+### Sprint 3
+## Application Test Cases
+### Sprint 1
+### Sprint 2
+### Sprint 3
+
+
+
+
+
+
+
+
