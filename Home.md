@@ -14,7 +14,7 @@
 # Project Design
 ## Brainstorming Design
 # Languages and Tools
-##![image](https://github.com/user-attachments/assets/f58799b9-82e0-4996-b608-39fec5fbe2f5)
+![image](https://github.com/user-attachments/assets/f58799b9-82e0-4996-b608-39fec5fbe2f5)
 ## Programming Languages and Frameworks
 ## Algorithms
 ## Databases
