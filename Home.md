@@ -1,8 +1,16 @@
 # AI master Wiki - Pace University Capstone Project
-![](file:///Users/ajlahate/Downloads/DALL%C2%B7E%202025-02-11%2000.00.01%20-%20A%20logo%20for%20'AI%20Master',%20a%20project%20focused%20on%20a%20Dungeons%20&%20Dragons-inspired%20novelist%20game.%20The%20design%20should%20blend%20fantasy%20and%20technology,%20featuring%20a%20.webp)
 # Project Description
-### here we will add project description
 # Team Members
+| Name | University Email | Role |
+|------|----------------|------|
+| Ajla Hate | ah71782n@pace.edu |  Backend Developer |
+| Clive Lewis | cl11588n@pace.edu | Developer / Tester |
+| Dhruv Joshi | dj17292n@pace.edu |  Scrum Master / Developer |
+| Dylan Pereira | dp46052n@pace.edu | Full Stack Developer |
+| Farham Khademi | fk61462n@pace.edu | Team Lead / Developer |
+| Mrunmai Nagtode | mn14098n@pace.edu | Developer / Tester |
+| Sharon Dsouza | sd37385n@pace.edu | Full Stack Developer |
+
 # Project Design
 ## Brainstorming Design
 # Languages and Tools
@@ -50,11 +58,3 @@
 ### Sprint 1
 ### Sprint 2
 ### Sprint 3
-
-
-
-
-
-
-
-
