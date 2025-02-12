@@ -51,6 +51,7 @@
 ### Sprint 3
 ## Retrospectives
 ### Sprint 0
+[Sprint0-Retrospective.pdf](https://github.com/user-attachments/files/18760496/Sprint0-Retrospective.pdf)
 ### Sprint 1
 ### Sprint 2
 ### Sprint 3
