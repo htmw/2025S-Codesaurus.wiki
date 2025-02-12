@@ -27,7 +27,7 @@
 ## Tools
 # AI master Final Application Artifacts
 ## Final MVP Demo
-### An AI-driven interactive novel where Users can become the main character and dynamically influence the story with unlimited choices. Using a dice roll to determine the success or failure of each user interaction, with the outcome shaping the progression of the narrative.
+An AI-driven interactive novel where Users can become the main character and dynamically influence the story with unlimited choices. Using a dice roll to determine the success or failure of each user interaction, with the outcome shaping the progression of the narrative.
 ## Application Manuals
 ### User Manual
 ### Deployment Manual
