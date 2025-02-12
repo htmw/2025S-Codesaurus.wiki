@@ -60,12 +60,12 @@
 ## Diagrams
 # Additional Project Artifacts
 ## Product Personas
-![image](https://github.com/user-attachments/assets/b6441a17-36ba-4670-b9d7-4d99bdf33dc3)
-1. [The Reader Persona.pdf](https://github.com/user-attachments/files/18760547/The.Reader.Persona.pdf)
-![image](https://github.com/user-attachments/assets/bc350de7-1eb6-4edf-b8b1-57370dbd0d45)
-2. [The Novelist Persona.pdf](https://github.com/user-attachments/files/18760550/The.Novelist.Persona.pdf)
-![image](https://github.com/user-attachments/assets/9bd9a1e0-e7d5-4e9a-a616-678dd7e93bc8)
-3. [The Gamer Persona.pdf](https://github.com/user-attachments/files/18760551/The.Gamer.Persona.pdf)
+1. ![image](https://github.com/user-attachments/assets/b6441a17-36ba-4670-b9d7-4d99bdf33dc3)
+ [The Reader Persona.pdf](https://github.com/user-attachments/files/18760547/The.Reader.Persona.pdf)
+2. ![image](https://github.com/user-attachments/assets/bc350de7-1eb6-4edf-b8b1-57370dbd0d45)
+[The Novelist Persona.pdf](https://github.com/user-attachments/files/18760550/The.Novelist.Persona.pdf)
+3. ![image](https://github.com/user-attachments/assets/9bd9a1e0-e7d5-4e9a-a616-678dd7e93bc8)
+ [The Gamer Persona.pdf](https://github.com/user-attachments/files/18760551/The.Gamer.Persona.pdf)
 ## Product User Stories and Acceptance Criteria
 ## User Stories and Acceptance Criteria Sprint wise
 ### Sprint 1
