@@ -20,7 +20,7 @@
 ### Player Status Manager
 ### Game Status Manager
 ### AI LLM Manager
-### Prompt Genrator Manager 
+### Prompt Generation Manager 
 ## Programming Languages and Frameworks
 ## Algorithms
 ## Databases
