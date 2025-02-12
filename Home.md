@@ -13,6 +13,7 @@
 
 # Project Design
 ## Brainstorming Design
+![image](https://github.com/user-attachments/assets/6b0c61ba-2a5d-4f42-b93a-dce13e8f9fec)
 # Languages and Tools
 ![image](https://github.com/user-attachments/assets/f58799b9-82e0-4996-b608-39fec5fbe2f5)
 ## Programming Languages and Frameworks
@@ -21,7 +22,6 @@
 ## Tools
 # AI master Final Application Artifacts
 ## Final MVP Demo
-![image](https://github.com/user-attachments/assets/6b0c61ba-2a5d-4f42-b93a-dce13e8f9fec)
 ## Application Manuals
 ### User Manual
 ### Deployment Manual
