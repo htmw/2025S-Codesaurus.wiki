@@ -16,6 +16,11 @@
 ![image](https://github.com/user-attachments/assets/6b0c61ba-2a5d-4f42-b93a-dce13e8f9fec)
 # Languages and Tools
 ![image](https://github.com/user-attachments/assets/f58799b9-82e0-4996-b608-39fec5fbe2f5)
+## Components
+### Player Status Manager
+### Game Status Manager
+### AI LLM Manager
+### Prompt Genrator Manager 
 ## Programming Languages and Frameworks
 ## Algorithms
 ## Databases
