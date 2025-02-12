@@ -60,9 +60,9 @@
 ## Diagrams
 # Additional Project Artifacts
 ## Product Personas
-[The Reader Persona.pdf](https://github.com/user-attachments/files/18760547/The.Reader.Persona.pdf)
-[The Novelist Persona.pdf](https://github.com/user-attachments/files/18760550/The.Novelist.Persona.pdf)
-[The Gamer Persona.pdf](https://github.com/user-attachments/files/18760551/The.Gamer.Persona.pdf)
+1. [The Reader Persona.pdf](https://github.com/user-attachments/files/18760547/The.Reader.Persona.pdf)
+2. [The Novelist Persona.pdf](https://github.com/user-attachments/files/18760550/The.Novelist.Persona.pdf)
+3. [The Gamer Persona.pdf](https://github.com/user-attachments/files/18760551/The.Gamer.Persona.pdf)
 ## Product User Stories and Acceptance Criteria
 ## User Stories and Acceptance Criteria Sprint wise
 ### Sprint 1
