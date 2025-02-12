@@ -55,6 +55,7 @@
 ### Sprint 2
 ### Sprint 3
 ## Team Working Agreement
+[TeamWorkingAgreement.pdf](https://github.com/user-attachments/files/18760483/TeamWorkingAgreement.pdf)
 ## Diagrams
 # Additional Project Artifacts
 ## Product Personas
