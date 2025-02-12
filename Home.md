@@ -21,6 +21,7 @@
 ## Tools
 # AI master Final Application Artifacts
 ## Final MVP Demo
+![image](https://github.com/user-attachments/assets/6b0c61ba-2a5d-4f42-b93a-dce13e8f9fec)
 ## Application Manuals
 ### User Manual
 ### Deployment Manual
