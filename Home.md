@@ -11,6 +11,14 @@
 | Mrunmai Nagtode | mn14098n@pace.edu | Developer / Tester |
 | Sharon Dsouza | sd37385n@pace.edu | Full Stack Developer |
 
+![image](https://github.com/user-attachments/assets/18f177e8-b012-4867-8256-f2c054415386)
+![image](https://github.com/user-attachments/assets/32fdc2c6-aca4-41e8-ac70-0e2a5cc35fa1)
+![image](https://github.com/user-attachments/assets/ec287b0e-5965-41dc-9937-5f0525e91fd6)
+![image](https://github.com/user-attachments/assets/18730321-ce82-422d-ad35-7dd8591d46c4)
+![image](https://github.com/user-attachments/assets/3b21dc24-23f9-4bdf-b460-4510754009ec)
+![image](https://github.com/user-attachments/assets/9a10fbe8-326f-4bc7-b28b-f4b6bf62cfbe)
+![image](https://github.com/user-attachments/assets/7e4893c8-7ed0-46e1-b862-4e14179d0649)
+
 
 # Project Design
 ## Brainstorming Design
