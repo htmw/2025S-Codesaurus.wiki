@@ -3,7 +3,7 @@
 # Team Members
 | Name | University Email | Role |
 |------|----------------|------|
-| Ajla Hate | ah71782n@pace.edu |  Backend Developer |
+| Ajla Hate | ah71782n@pace.edu |  Backend Developer |![image](https://github.com/user-attachments/assets/7c526291-9cc4-4524-8768-d2f772acdf29)|
 | Clive Lewis | cl11588n@pace.edu | Developer / Tester |
 | Dhruv Joshi | dj17292n@pace.edu |  Scrum Master / Developer |
 | Dylan Pereira | dp46052n@pace.edu | Full Stack Developer |
