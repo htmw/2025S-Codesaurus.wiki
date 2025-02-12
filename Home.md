@@ -34,6 +34,7 @@
 ### API Documentation
 ### AI master Technical Paper
 # CS691 - Spring 2025 Deliverables
+![image](https://github.com/user-attachments/assets/bc82ee60-1fb1-4062-9169-33c60f0cd5e2)
 ## Presentations (Sprint Reviews)
 ### Sprint 0
 ### Sprint 1
