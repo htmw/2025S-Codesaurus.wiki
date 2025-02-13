@@ -23,7 +23,7 @@ These choices can:
 | Mrunmai Nagtode | mn14098n@pace.edu | Developer / Tester |
 | Sharon Dsouza | sd37385n@pace.edu | Full Stack Developer |
 
-![image](https://github.com/user-attachments/assets/3b21dc24-23f9-4bdf-b460-4510754009ec)
+| ![image](https://github.com/user-attachments/assets/3b21dc24-23f9-4bdf-b460-4510754009ec) | testing |
 ![image](https://github.com/user-attachments/assets/9a10fbe8-326f-4bc7-b28b-f4b6bf62cfbe)
 ![image](https://github.com/user-attachments/assets/7e4893c8-7ed0-46e1-b862-4e14179d0649)
 ![image](https://github.com/user-attachments/assets/32fdc2c6-aca4-41e8-ac70-0e2a5cc35fa1)
