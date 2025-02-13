@@ -57,7 +57,7 @@ An AI-driven interactive novel where Users can become the main character and dyn
 ![image](https://github.com/user-attachments/assets/cc94d783-ead2-448a-b414-3cc5981792f1)
 ## Presentations (Sprint Reviews)
 ### Sprint 0
-[View Deliverable 0 Presentation Slides as PDF]
+[View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/main/Codesaurus_Sprint%200.pdf)
 ### Sprint 1
 ### Sprint 2
 ### Sprint 3
