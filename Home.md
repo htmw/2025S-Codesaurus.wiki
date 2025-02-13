@@ -10,6 +10,8 @@ These choices can:
 * Provoke ethical dilemmas
 * Unlock secret plots
 
+[Project Description as PDF](https://github.com/user-attachments/files/18777024/ProjectDescription.pdf)
+
 # Team Members
 | Name | University Email | Role |
 |------|----------------|------|
