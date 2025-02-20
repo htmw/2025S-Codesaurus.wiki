@@ -177,7 +177,7 @@ An AI-driven interactive novel where Users can become the main character and dyn
 ### Sprint 0
 0. [Watch Sprint 0 Retrospective Video](https://youtu.be/bftBNxYDi-s)
 <br />0a.[View Sprint 0 Retrospective as PDF](https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Sprint0/Sprint0-Retrospective.pdf)
-<br />0b.[Click here to download Sprint 0 Retrospective](https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Sprint0/Sprint0-Retrospective.pdf)
+<br />0b.[Click here to download Sprint 0 Retrospective](https://github.com/htmw/2025SCodesaurus/blob/main/Documents/Sprint0/Sprint_0_retrospective.mp4)
 
 ### Sprint 1
 ### Sprint 2
