@@ -1,4 +1,6 @@
 # Quest Wiki - Pace University Capstone Project
+***
+
 # Project Description
 Quest aims to be an interactive web-based platform to experience a novel, that allows users to dive into a thrilling world of imagination.
 Quest is intended to blend compelling storytelling with player agency. It allows readers to shape the narrative by making choices that directly impact the story's progression.<br>
