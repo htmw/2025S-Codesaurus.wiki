@@ -11,9 +11,9 @@ These choices can:
 Quest tackles the challenges by using a gamified version of novel with simulations. It has the potential to make learning fun and engaging while boosting creativity and imagination.
 
 
-[Project Description as PDF](https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/ProjectDescription/ProjectDescription.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/ProjectDescription/ProjectDescription.docx">Download Project Description as Word Document</a>
+[Project Description as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/ProjectDescription/ProjectDescription.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/ProjectDescription/ProjectDescription.docx">Download Project Description as Word Document</a>
 
-<img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/Designs/home-image.png" width="650" height="350" >
+<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/home-image.png" width="650" height="350" >
 
 ***
 
@@ -21,33 +21,33 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 <table style="width:100%; border-collapse: collapse;">
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/ajla.jpg" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/ajla.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Ajla Hate<br>(<a href="mailto:ah71782n@pace.edu">ah71782n@pace.edu </a>)<br />Backend Developer<br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/clive.jpg" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/clive.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Clive Lewis<br>(<a href="mailto:cl11588n@pace.edu">cl11588n@pace.edu</a>)<br />Developer/Tester<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/dhruv.jpg" width="180" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/dhruv.jpg" width="180" height="250" style="object-fit: cover;">
       <br />Dhruv Joshi<br>(<a href="mailto:dj17292n@pace.edu">dj17292n@pace.edu</a>)<br />Scrum Master/Developer<br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/dylan.jpg" width="200" height="350" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/dylan.jpg" width="200" height="350" style="object-fit: cover;">
       <br />Dylan Pereira<br>(<a href="mailto:dp46052n@pace.edu">dp46052n@pace.edu </a>)<br />Full Stack Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/farham.png" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/farham.png" width="200" height="250" style="object-fit: cover;">
       <br />Farham Khademi<br />(<a href="mailto:fk61462n@pace.edu">fk61462n@pace.edu</a>)<br />Team Lead/Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/mrunmai.png" width="250" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/mrunmai.png" width="250" height="250" style="object-fit: cover;">
       <br />Mrunmai Nagtode<br>(<a href="mailto:mn14098n@pace.edu">mn14098n@pace.edu</a>)<br />Developer/Tester<br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/sharon.JPG" width="200" height="350" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/sharon.JPG" width="200" height="350" style="object-fit: cover;">
       <br />Sharon Dsouza<br />(<a href="mailto:sd37385n@pace.edu">sd37385n@pace.edu</a>)<br />Full Stack Developer<br>
     </td>
   </tr>
@@ -57,7 +57,7 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 
 # Project Design
 ## Brainstorming Design
-<img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/Designs/brainstorm.png" width="650" height="350">
+<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/brainstorm.png" width="650" height="350">
 
 # Languages and Tools
 ## Components
@@ -70,23 +70,23 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/js.png" title="JS" alt="JS" width="70" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/js.png" title="JS" alt="JS" width="70" height="70"/>
       <br />JavaScript
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/react.png" title="React" alt="React" width="90" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/react.png" title="React" alt="React" width="90" height="70"/>
       <br />React
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/express.png" title="Express" alt="Express" width="90" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/express.png" title="Express" alt="Express" width="90" height="70"/>
       <br />Express
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/openai.png" title="OpenAi API" alt="OpenAI" CSS" width="70" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/openai.png" title="OpenAi API" alt="OpenAI" CSS" width="70" height="70"/>
       <br />OpenAI API
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/node.png" title="NodeJS" alt=NodeJS" width="90" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/node.png" title="NodeJS" alt=NodeJS" width="90" height="70"/>
       <br />NodeJS
     </td>
     
@@ -98,7 +98,7 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/mongo.png" title="MongoDB" alt="Firebase" width="90" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/mongo.png" title="MongoDB" alt="Firebase" width="90" height="70"/>
       <br />MongoDB
     </td>
   </tr>
@@ -108,23 +108,23 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/slack.png" height="70" width="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/slack.png" height="70" width="70"/>
       <br />Slack
     </td> 
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/vscode.png" title="VSCode" alt="VSCode" width="70" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/vscode.png" title="VSCode" alt="VSCode" width="70" height="70"/>
       <br />VSCode
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/github.jpg" title="VSCode" alt="GitHub" width="70" height="70" />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/github.jpg" title="VSCode" alt="GitHub" width="70" height="70" />
       <br />GitHub
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/jira.png" title="Jira" alt="Jira" width="70" height="70" />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/jira.png" title="Jira" alt="Jira" width="70" height="70" />
       <br />Jira
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/figma.jpg" title="Figma" alt="Figma" width="70" height="70" />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/figma.jpg" title="Figma" alt="Figma" width="70" height="70" />
       <br />Figma
     </td>
   </tr>
@@ -134,7 +134,7 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 
 # Quest Final Application Artifacts
 ## Final MVP Demo
-An AI-driven interactive novel where Users can become the main character and dynamically influence the story with unlimited choices. Using a dice roll to determine the success or failure of each user interaction, with the outcome shaping the progression of the narrative.
+An AI-driven interactive novel where Users can become the master character and dynamically influence the story with unlimited choices. Using a dice roll to determine the success or failure of each user interaction, with the outcome shaping the progression of the narrative.
 
 ## Application Manuals
 ### User Manual
@@ -146,7 +146,7 @@ An AI-driven interactive novel where Users can become the main character and dyn
 
 # CS691 - Spring 2025 Deliverables
 
-<img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/Designs/sprint-plan.png" width="650" height="350" >
+<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/sprint-plan.png" width="650" height="350" >
 
 
 ***
@@ -158,8 +158,8 @@ An AI-driven interactive novel where Users can become the main character and dyn
 ### Sprint 0
 
 0. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=cPiL4gttkJM)
-<br />0a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Sprint0/Codesaurus_Sprint%200.pdf)
-<br />0b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Sprint0/Codesaurus_Sprint%200.pptx)
+<br />0a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Codesaurus_Sprint%200.pdf)
+<br />0b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Codesaurus_Sprint%200.pptx)
 
 ### Sprint 1
 ### Sprint 2
@@ -176,32 +176,32 @@ An AI-driven interactive novel where Users can become the main character and dyn
 ## Retrospectives
 ### Sprint 0
 0. [Watch Sprint 0 Retrospective Video](https://youtu.be/bftBNxYDi-s)
-<br />0a.[View Sprint 0 Retrospective as PDF](https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Sprint0/Sprint0-Retrospective.pdf)
-<br />0b.[Click here to download Sprint 0 Retrospective](https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Sprint0/Sprint_0_retrospective.mp4)
+<br />0a.[View Sprint 0 Retrospective as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Sprint0-Retrospective.pdf)
+<br />0b.[Click here to download Sprint 0 Retrospective](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Sprint_0_retrospective.mp4)
 
 ### Sprint 1
 ### Sprint 2
 ### Sprint 3
 ## Team Working Agreement
-[View Team Working Agreement as PDF](https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/TeamWorkingAgreement/TeamWorkingAgreement.pdf)
+[View Team Working Agreement as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/TeamWorkingAgreement/TeamWorkingAgreement.pdf)
 ## Diagrams
 # Additional Project Artifacts
 ## Product Personas
 <table style="width:100%; border-collapse: collapse;">
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/Personas/reader.png" width="200" height="250" style="object-fit: cover;">
-      <br />Betty Thompson<br><a href="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/UserPersonas/TheReaderPersona.pdf">1. The Reader Persona as PDF </a><br />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Personas/reader.png" width="200" height="250" style="object-fit: cover;">
+      <br />Betty Thompson<br><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/UserPersonas/TheReaderPersona.pdf">1. The Reader Persona as PDF </a><br />
       <br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/Personas/novelist.png" width="200" height="250" style="object-fit: cover;">
-      <br />John Olwen<br><a href="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/UserPersonas/TheNovelistPersona.pdf">2. The Novelist Persona as PDF </a><br />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Personas/novelist.png" width="200" height="250" style="object-fit: cover;">
+      <br />John Olwen<br><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/UserPersonas/TheNovelistPersona.pdf">2. The Novelist Persona as PDF </a><br />
       <br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/Personas/gamer.png" width="200" height="250" style="object-fit: cover;">
-      <br />John Bourne<br><a href="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/UserPersonas/TheGamerPersona.pdf">3. The Gamer Persona as PDF </a><br />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Personas/gamer.png" width="200" height="250" style="object-fit: cover;">
+      <br />John Bourne<br><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/UserPersonas/TheGamerPersona.pdf">3. The Gamer Persona as PDF </a><br />
       <br>
     </td>
   </tr>
