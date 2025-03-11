@@ -32,6 +32,10 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/dhruv.jpg" width="180" height="250" style="object-fit: cover;">
       <br />Dhruv Joshi<br>(<a href="mailto:dj17292n@pace.edu">dj17292n@pace.edu</a>)<br />Scrum Master/Developer<br>
     </td>
+    <td align="center" valign="center" style="padding: 5px;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/mrunmai.png" width="200" height="250" style="object-fit: cover;">
+      <br />Mrunmai Nagtode<br>(<a href="mailto:mn14098n@pace.edu">mn14098n@pace.edu</a>)<br />Developer/Tester<br>
+    </td>
   </tr>
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
@@ -41,10 +45,6 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
     <td align="center" valign="center" style="padding: 5px;">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/farham.png" width="200" height="250" style="object-fit: cover;">
       <br />Farham Khademi<br />(<a href="mailto:fk61462n@pace.edu">fk61462n@pace.edu</a>)<br />Team Lead/Developer<br>
-    </td>
-    <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/mrunmai.png" width="200" height="250" style="object-fit: cover;">
-      <br />Mrunmai Nagtode<br>(<a href="mailto:mn14098n@pace.edu">mn14098n@pace.edu</a>)<br />Developer/Tester<br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/sharon.JPG" width="200" height="350" style="object-fit: cover;">
