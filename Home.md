@@ -43,7 +43,7 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
       <br />Farham Khademi<br />(<a href="mailto:fk61462n@pace.edu">fk61462n@pace.edu</a>)<br />Team Lead/Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/mrunmai.png" width="250" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/mrunmai.png" width="200" height="250" style="object-fit: cover;">
       <br />Mrunmai Nagtode<br>(<a href="mailto:mn14098n@pace.edu">mn14098n@pace.edu</a>)<br />Developer/Tester<br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
