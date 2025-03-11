@@ -29,13 +29,13 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
       <br />Clive Lewis<br>(<a href="mailto:cl11588n@pace.edu">cl11588n@pace.edu</a>)<br />Developer/Tester<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/dhruv.jpg" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/dhruv.jpg" width="180" height="250" style="object-fit: cover;">
       <br />Dhruv Joshi<br>(<a href="mailto:dj17292n@pace.edu">dj17292n@pace.edu</a>)<br />Scrum Master/Developer<br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/dylan.jpg" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/dylan.jpg" width="200" height="350" style="object-fit: cover;">
       <br />Dylan Pereira<br>(<a href="mailto:dp46052n@pace.edu">dp46052n@pace.edu </a>)<br />Full Stack Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
@@ -43,11 +43,11 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
       <br />Farham Khademi<br />(<a href="mailto:fk61462n@pace.edu">fk61462n@pace.edu</a>)<br />Team Lead/Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/mrunmai.png" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/mrunmai.png" width="250" height="250" style="object-fit: cover;">
       <br />Mrunmai Nagtode<br>(<a href="mailto:mn14098n@pace.edu">mn14098n@pace.edu</a>)<br />Developer/Tester<br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/sharon.JPG" width="200" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProfileImages/sharon.JPG" width="200" height="350" style="object-fit: cover;">
       <br />Sharon Dsouza<br />(<a href="mailto:sd37385n@pace.edu">sd37385n@pace.edu</a>)<br />Full Stack Developer<br>
     </td>
   </tr>
@@ -57,7 +57,7 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 
 # Project Design
 ## Brainstorming Design
-<img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/Designs/brainstorm.png" width="600" height="400">
+<img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/Designs/brainstorm.png" width="650" height="350">
 
 # Languages and Tools
 ## Components
@@ -70,7 +70,7 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/js.png" title="JS" alt="JS" width="90" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/js.png" title="JS" alt="JS" width="70" height="70"/>
       <br />JavaScript
     </td>
     <td align="center" valign="center">
@@ -78,11 +78,11 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
       <br />React
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/python.png" title="Python" alt="Python" width="90" height="70"/>
-      <br />Python
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/express.png" title="Express" alt="Express" width="90" height="70"/>
+      <br />Express
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/openai.png" title="OpenAi API" alt="OpenAI" CSS" width="90" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/openai.png" title="OpenAi API" alt="OpenAI" CSS" width="70" height="70"/>
       <br />OpenAI API
     </td>
     <td align="center" valign="center">
@@ -108,23 +108,23 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/slack.png" height="70" width="90"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/slack.png" height="70" width="70"/>
       <br />Slack
     </td> 
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/vscode.png" title="VSCode" alt="VSCode" width="90" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/vscode.png" title="VSCode" alt="VSCode" width="70" height="70"/>
       <br />VSCode
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/github.jpg" title="VSCode" alt="GitHub" width="90" height="70" />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/github.jpg" title="VSCode" alt="GitHub" width="70" height="70" />
       <br />GitHub
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/jira.png" title="Jira" alt="Jira" width="90" height="70" />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/jira.png" title="Jira" alt="Jira" width="70" height="70" />
       <br />Jira
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/figma.jpg" title="Figma" alt="Figma" width="90" height="70" />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/main/Documents/Images/ProgrammingLanguages/figma.jpg" title="Figma" alt="Figma" width="70" height="70" />
       <br />Figma
     </td>
   </tr>
