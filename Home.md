@@ -93,6 +93,7 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
   </tr>
 </table>
 
+***
 ## Algorithms
 ## Databases
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
@@ -153,8 +154,6 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Presentations (Sprint Reviews)
 
-***
-
 ### Sprint 0
 
 0. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=cPiL4gttkJM)
@@ -164,15 +163,24 @@ An AI-driven interactive novel where Users can become the master character and d
 ### Sprint 1
 ### Sprint 2
 ### Sprint 3
+
+***
+
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 0
 ### Sprint 1
 ### Sprint 2
 ### Sprint 3
+
+***
+
 ## Sprint Planning
 ### Sprint 1
 ### Sprint 2
 ### Sprint 3
+
+***
+
 ## Retrospectives
 ### Sprint 0
 0. [Watch Sprint 0 Retrospective Video](https://youtu.be/bftBNxYDi-s)
@@ -182,9 +190,18 @@ An AI-driven interactive novel where Users can become the master character and d
 ### Sprint 1
 ### Sprint 2
 ### Sprint 3
+
+***
+
 ## Team Working Agreement
 [View Team Working Agreement as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/TeamWorkingAgreement/TeamWorkingAgreement.pdf)
+
+***
+
 ## Diagrams
+
+***
+
 # Additional Project Artifacts
 ## Product Personas
 <table style="width:100%; border-collapse: collapse;">
@@ -207,11 +224,16 @@ An AI-driven interactive novel where Users can become the master character and d
   </tr>
 </table>
 
+***
+
 ## Product User Stories and Acceptance Criteria
 ## User Stories and Acceptance Criteria Sprint wise
 ### Sprint 1
 ### Sprint 2
 ### Sprint 3
+
+***
+
 ## Application Test Cases
 ### Sprint 1
 ### Sprint 2
