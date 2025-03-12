@@ -162,6 +162,14 @@ An AI-driven interactive novel where Users can become the master character and d
 <br />0b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Codesaurus_Sprint%200.pptx)
 
 ### Sprint 1
+
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=VMSrfIfPSXc) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/video1668252801.mp4)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](??)
+<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Quest_Sprint1_Presentation.pptx)
+<br />1c. [Link to Prototype](??)
+<br />1d. [Watch Sprint 1 Demo](??) | [Click here to download mp4 File](??)
+<br />1e. [Sprint 1 Front-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/master/Backend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/master/frontend)
+
 ### Sprint 2
 ### Sprint 3
 
@@ -169,7 +177,11 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 0
+<br />1. [Completed Tasks](??)
+
 ### Sprint 1
+<br />1. [Sprint 1 Burntdown Chart](??) | [Sprint 1 Completed Tasks](??)
+
 ### Sprint 2
 ### Sprint 3
 
@@ -177,6 +189,8 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Sprint Planning
 ### Sprint 1
+<br />1.[Watch Deliverable 1 Sprint Planning Video](?) | [Click here to download mp4 file](?)
+
 ### Sprint 2
 ### Sprint 3
 
@@ -184,22 +198,28 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Retrospectives
 ### Sprint 0
-0. [Watch Sprint 0 Retrospective Video](https://youtu.be/bftBNxYDi-s)
-<br />0a.[View Sprint 0 Retrospective as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Sprint0-Retrospective.pdf)
-<br />0b.[Click here to download Sprint 0 Retrospective](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Sprint_0_retrospective.mp4)
+<br />1. [Watch Sprint 0 Retrospective Video](https://youtu.be/bftBNxYDi-s) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Sprint_0_retrospective.mp4)
 
 ### Sprint 1
+<br />1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=6PBpsAkZN1Y) | [Click here to download mp4 File](??)
+
 ### Sprint 2
 ### Sprint 3
 
 ***
 
 ## Team Working Agreement
-[View Team Working Agreement as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/TeamWorkingAgreement/TeamWorkingAgreement.pdf)
+[Team Working Agreement as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/TeamWorkingAgreement/TeamWorkingAgreement.pdf)
 
 ***
 
 ## Diagrams
+<br /> [Architecture Diagram](https://www.youtube.com/watch?v=6PBpsAkZN1Y)
+<br /> [ER-Diagram](https://www.youtube.com/watch?v=6PBpsAkZN1Y)
+<br /> [Context Diagram](https://www.youtube.com/watch?v=6PBpsAkZN1Y)
+<br /> [Sequence Diagram](https://www.youtube.com/watch?v=6PBpsAkZN1Y)
+
+
 
 ***
 
@@ -230,6 +250,8 @@ An AI-driven interactive novel where Users can become the master character and d
 ## Product User Stories and Acceptance Criteria
 ## User Stories and Acceptance Criteria Sprint wise
 ### Sprint 1
+<br /> [View User Stories and Acceptance Criteria Spreadsheet as PDF](??)
+
 ### Sprint 2
 ### Sprint 3
 
@@ -237,5 +259,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Application Test Cases
 ### Sprint 1
+<br /> [View Test Cases as PDF](??)
+
 ### Sprint 2
 ### Sprint 3
