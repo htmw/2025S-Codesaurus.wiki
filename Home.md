@@ -163,12 +163,11 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=VMSrfIfPSXc) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/video1668252801.mp4)
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=VMSrfIfPSXc) | [Click here to download mp4 File](??)
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](??)
 <br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Quest_Sprint1_Presentation.pptx)
-<br />1c. [Link to Prototype](??)
-<br />1d. [Watch Sprint 1 Demo](??) | [Click here to download mp4 File](??)
-<br />1e. [Sprint 1 Front-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/master/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/master/Backend)
+<br />1c. [Link to Prototype](https://www.figma.com/design/Hs22L1Dah7ZG8npc6xU26J/Quest-AI?node-id=0-1&t=KmDr5299Db4jN1fP-0)
+<br />1d. [Sprint 1 Front-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/master/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/master/Backend)
 
 ### Sprint 2
 ### Sprint 3
@@ -180,7 +179,8 @@ An AI-driven interactive novel where Users can become the master character and d
 <br />1. [Completed Tasks](??)
 
 ### Sprint 1
-<br />1. [Sprint 1 Burntdown Chart](??) | [Sprint 1 Completed Tasks](??)
+<br />1. [Sprint 1 Burntdown Chart](https://github.com/htmw/2025SCodesaurus/blob/master/Documents/BurndownCharts/Burndown%20Chart%201.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint%201/Sprint%201%20Completed%20Tasks.png)
+
 
 ### Sprint 2
 ### Sprint 3
@@ -189,7 +189,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Sprint Planning
 ### Sprint 1
-<br />1.[Watch Deliverable 1 Sprint Planning Video](?) | [Click here to download mp4 file](?)
+1.[Watch Deliverable 1 Sprint Planning Video](?) | [Click here to download mp4 file](?)
 
 ### Sprint 2
 ### Sprint 3
@@ -198,10 +198,10 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Retrospectives
 ### Sprint 0
-<br />1. [Watch Sprint 0 Retrospective Video](https://youtu.be/bftBNxYDi-s) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Sprint_0_retrospective.mp4)
+1. [Watch Sprint 0 Retrospective Video](https://youtu.be/bftBNxYDi-s) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Sprint_0_retrospective.mp4)
 
 ### Sprint 1
-<br />1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=6PBpsAkZN1Y) | [Click here to download mp4 File](??)
+1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=6PBpsAkZN1Y) | [Click here to download mp4 File](??)
 
 ### Sprint 2
 ### Sprint 3
@@ -214,10 +214,11 @@ An AI-driven interactive novel where Users can become the master character and d
 ***
 
 ## Diagrams
-<br /> [Architecture Diagram](https://www.youtube.com/watch?v=6PBpsAkZN1Y)
-<br /> [ER-Diagram](https://www.youtube.com/watch?v=6PBpsAkZN1Y)
-<br /> [Context Diagram](https://www.youtube.com/watch?v=6PBpsAkZN1Y)
-<br /> [Sequence Diagram](https://www.youtube.com/watch?v=6PBpsAkZN1Y)
+[Architecture Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Architecture%20Diagram%20.png)
+<br /> [ER-Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/ER-Diagram.png)
+<br /> [Context Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Context%20Diagram.pdf)
+<br /> [Sequence Diagram](https://github.com/htmw/2025SCodesaurus/blob/master/Documents/Diagrams/Copy%20of%20Quest%20Sequence%20Diagrams.drawio.png)
+
 
 
 
@@ -248,9 +249,11 @@ An AI-driven interactive novel where Users can become the master character and d
 ***
 
 ## Product User Stories and Acceptance Criteria
+ [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint%201/User%20Stories%20and%20Acceptance%20Criteria.pdf)
 ## User Stories and Acceptance Criteria Sprint wise
 ### Sprint 1
-<br /> [View User Stories and Acceptance Criteria Spreadsheet as PDF](??)
+ [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025SCodesaurus/blob/master/Documents/Sprint%201/Userstory%20and%20Acceptance%20Criteria%20Sprintwise1.png)
+
 
 ### Sprint 2
 ### Sprint 3
@@ -259,7 +262,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Application Test Cases
 ### Sprint 1
-<br /> [View Test Cases as PDF](??)
+[View Test Cases as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint%201/User%20Stories%20-%20Test%20Cases.pdf)
 
 ### Sprint 2
 ### Sprint 3
