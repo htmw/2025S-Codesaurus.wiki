@@ -168,7 +168,7 @@ An AI-driven interactive novel where Users can become the master character and d
 <br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Quest_Sprint1_Presentation.pptx)
 <br />1c. [Link to Prototype](??)
 <br />1d. [Watch Sprint 1 Demo](??) | [Click here to download mp4 File](??)
-<br />1e. [Sprint 1 Front-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/master/Backend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/master/frontend)
+<br />1e. [Sprint 1 Front-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/master/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/master/Backend)
 
 ### Sprint 2
 ### Sprint 3
