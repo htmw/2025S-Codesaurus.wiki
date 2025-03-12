@@ -176,10 +176,11 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 0
-<br />1. [Completed Tasks](??)
+1. [Completed Tasks](??)
 
 ### Sprint 1
-<br />1. [Sprint 1 Burntdown Chart](https://github.com/htmw/2025SCodesaurus/blob/master/Documents/BurndownCharts/Burndown%20Chart%201.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint%201/Sprint%201%20Completed%20Tasks.png)
+1. [Sprint 1 Burntdown Chart](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/BurndownCharts/Burndown%20Chart%201.png)
+| [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint%201/Sprint%201%20Completed%20Tasks.png)
 
 
 ### Sprint 2
