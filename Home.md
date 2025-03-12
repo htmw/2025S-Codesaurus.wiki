@@ -217,7 +217,8 @@ An AI-driven interactive novel where Users can become the master character and d
 [Architecture Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Architecture%20Diagram%20.png)
 <br /> [ER-Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/ER-Diagram.png)
 <br /> [Context Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Context%20Diagram.pdf)
-<br /> [Sequence Diagram](https://github.com/htmw/2025SCodesaurus/blob/master/Documents/Diagrams/Copy%20of%20Quest%20Sequence%20Diagrams.drawio.png)
+<br /> [Sequence Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Copy%20of%20Quest%20Sequence%20Diagrams.drawio.png)
+
 
 
 
@@ -252,7 +253,8 @@ An AI-driven interactive novel where Users can become the master character and d
  [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint%201/User%20Stories%20and%20Acceptance%20Criteria.pdf)
 ## User Stories and Acceptance Criteria Sprint wise
 ### Sprint 1
- [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025SCodesaurus/blob/master/Documents/Sprint%201/Userstory%20and%20Acceptance%20Criteria%20Sprintwise1.png)
+ [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint%201/Userstory%20and%20Acceptance%20Criteria%20Sprintwise1.png)
+
 
 
 ### Sprint 2
