@@ -262,7 +262,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Application Test Cases
 ### Sprint 1
-[View Test Cases as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint%201/User%20Stories%20-%20Test%20Cases.pdf)
+[View Test Cases as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories-TestCases.pdf)
 
 ### Sprint 2
 ### Sprint 3
