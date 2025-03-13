@@ -164,7 +164,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=VMSrfIfPSXc) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint0_Presentation.mp4)
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=VMSrfIfPSXc) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint1_Presentation.mp4)
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Quest_Sprint1_Presentation.pdf)
 <br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Quest_Sprint1_Presentation.pptx)
 <br />1c. [Link to Prototype](https://www.figma.com/design/Hs22L1Dah7ZG8npc6xU26J/Quest-AI?node-id=0-1&t=KmDr5299Db4jN1fP-0)
