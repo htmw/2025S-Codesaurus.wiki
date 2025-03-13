@@ -203,7 +203,7 @@ An AI-driven interactive novel where Users can become the master character and d
 1. [Watch Sprint 0 Retrospective Video](https://youtu.be/bftBNxYDi-s) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint0_Retrospective.mp4)
 
 ### Sprint 1
-1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=6PBpsAkZN1Y) | [Click here to download mp4 File]()
+1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=6PBpsAkZN1Y) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint1_Retrospective.mp4)
 
 ### Sprint 2
 ### Sprint 3
