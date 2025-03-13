@@ -163,7 +163,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=VMSrfIfPSXc) | [Click here to download mp4 File](??)
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=VMSrfIfPSXc) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/2bcb0196f38b66333fb1e0277102552c238984dd/Documents/Videos/Quest_Sprint1_Presentation.mp4)
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Quest_Sprint1_Presentation.pdf)
 <br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Quest_Sprint1_Presentation.pptx)
 <br />1c. [Link to Prototype](https://www.figma.com/design/Hs22L1Dah7ZG8npc6xU26J/Quest-AI?node-id=0-1&t=KmDr5299Db4jN1fP-0)
@@ -190,7 +190,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Sprint Planning
 ### Sprint 1
-1.[Watch Deliverable 1 Sprint Planning Video](?) | [Click here to download mp4 file](?)
+1.[Watch Deliverable 1 Sprint Planning Video](https://youtu.be/Gjqy-_X6Eis) | [Click here to download mp4 file](https://github.com/htmw/2025S-Codesaurus/blob/2bcb0196f38b66333fb1e0277102552c238984dd/Documents/Videos/Quest_Sprint1_Retrospective.mp4)
 
 ### Sprint 2
 ### Sprint 3
@@ -202,7 +202,7 @@ An AI-driven interactive novel where Users can become the master character and d
 1. [Watch Sprint 0 Retrospective Video](https://youtu.be/bftBNxYDi-s) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Sprint_0_retrospective.mp4)
 
 ### Sprint 1
-1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=6PBpsAkZN1Y) | [Click here to download mp4 File](??)
+1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=6PBpsAkZN1Y) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/2bcb0196f38b66333fb1e0277102552c238984dd/Documents/Videos/Quest_Sprint1_Retrospective.mp4)
 
 ### Sprint 2
 ### Sprint 3
