@@ -214,11 +214,19 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ***
 
-## Diagrams
-1. [Architecture Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Architecture_Diagram.png)
-2. [ER-Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/ER_Diagram.png)
-3. [Context Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Context_Diagram.pdf)
-4. [Sequence Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Sequence_Diagrams.png)
+<h2>Diagrams</h2>
+
+<h3>Architecture Diagram</h3>
+<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Architecture_Diagram.png" alt="Architecture Diagram" width="600">
+
+<h3>ER-Diagram</h3>
+<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/ER_Diagram.png" alt="ER Diagram" width="600">
+
+<h3>Context Diagram</h3>
+<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Context_Diagram.png" alt="ER Diagram" width="600">
+
+<h3>Sequence Diagram</h3>
+<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Sequence_Diagrams.png" alt="Sequence Diagram" width="600">
 
 
 ***
