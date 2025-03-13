@@ -84,7 +84,7 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/openai.png" title="OpenAi API" alt="OpenAI" CSS" height="70"/>
-      <br />OpenAI API
+      <br />OpenAI
     </td>
     <td align="center" valign="center">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/node.png" title="NodeJS" alt=NodeJS" height="70"/>
@@ -100,7 +100,7 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/mongo.png" title="MongoDB" alt="Firebase" width="90" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/mongo.png" title="MongoDB" alt="Firebase" height="70"/>
       <br />MongoDB
     </td>
   </tr>
@@ -110,23 +110,23 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/slack.png" height="70" width="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/slack.png" height="70"/>
       <br />Slack
     </td> 
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/vscode.png" title="VSCode" alt="VSCode" width="70" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/vscode.png" title="VSCode" alt="VSCode" height="70"/>
       <br />VSCode
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/github.jpg" title="VSCode" alt="GitHub" width="70" height="70" />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/github.jpg" title="VSCode" alt="GitHub" height="70" />
       <br />GitHub
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/jira.png" title="Jira" alt="Jira" width="70" height="70" />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/jira.png" title="Jira" alt="Jira" height="70" />
       <br />Jira
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/figma.jpg" title="Figma" alt="Figma" width="70" height="70" />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/figma.jpg" title="Figma" alt="Figma" height="70" />
       <br />Figma
     </td>
   </tr>
