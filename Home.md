@@ -179,7 +179,7 @@ An AI-driven interactive novel where Users can become the master character and d
 1. [Completed Tasks]()
 
 ### Sprint 1
-1. [Sprint 1 Burntdown Chart](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/BurndownCharts/BurndownChart1.png)
+1. [Sprint 1 Burndown Chart](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/BurndownCharts/BurndownChart1.png)
 | [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Sprint1CompletedTasks.png)
 
 
@@ -248,10 +248,10 @@ An AI-driven interactive novel where Users can become the master character and d
 ***
 
 ## Product User Stories and Acceptance Criteria
- [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/User%20Stories%20and%20Acceptance%20Criteria.pdf)
-## User Stories and Acceptance Criteria Sprint wise
+ [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/ProductBacklog.pdf) | [Download Product Backlog as Excel Workbook] (https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/ProductBacklog.xlsx)
+## User Stories and Acceptance Criteria Sprintwise
 ### Sprint 1
- [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint%201/Userstory%20and%20Acceptance%20Criteria%20Sprintwise1.png)
+ [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories-Sprintwise1.pdf) | [Download Sprint 1 User Stories and Acceptance Criteria as Excel Workbook] (https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories-Sprintwise1.xlsx)
 
 
 
@@ -262,7 +262,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Application Test Cases
 ### Sprint 1
-[View Test Cases as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories-TestCases.pdf)
+[View Test Cases as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories-TestCases.pdf) | [Download Sprint 1 User Stories and Test Cases a as Excel Workbook] (https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories-TestCases.xlsx)
 
 ### Sprint 2
 ### Sprint 3
