@@ -71,23 +71,23 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/js.png" title="JS" alt="JS" width="70" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/js.png" title="JS" alt="JS" height="70"/>
       <br />JavaScript
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/react.png" title="React" alt="React" width="90" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/react.png" title="React" alt="React" height="70"/>
       <br />React
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/express.png" title="Express" alt="Express" width="90" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/express.png" title="Express" alt="Express" height="70"/>
       <br />Express
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/openai.png" title="OpenAi API" alt="OpenAI" CSS" width="70" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/openai.png" title="OpenAi API" alt="OpenAI" CSS" height="70"/>
       <br />OpenAI API
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/node.png" title="NodeJS" alt=NodeJS" width="90" height="70"/>
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/node.png" title="NodeJS" alt=NodeJS" height="70"/>
       <br />NodeJS
     </td>
     
