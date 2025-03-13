@@ -22,36 +22,36 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 <table style="width:100%; border-collapse: collapse;">
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/ajla.jpg" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/ajla.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Ajla Hate<br>(<a href="mailto:ah71782n@pace.edu">ah71782n@pace.edu </a>)<br />Backend Developer<br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/clive.jpg" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/clive.jpg" width="200" height="250" style="object-fit: cover;">
       <br />Clive Lewis<br>(<a href="mailto:cl11588n@pace.edu">cl11588n@pace.edu</a>)<br />Developer/Tester<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/dhruv.jpg" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/dhruv.jpg" width="180" height="250" style="object-fit: cover;">
       <br />Dhruv Joshi<br>(<a href="mailto:dj17292n@pace.edu">dj17292n@pace.edu</a>)<br />Scrum Master/Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/mrunmai.png" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/mrunmai.png" width="200" height="250" style="object-fit: cover;">
       <br />Mrunmai Nagtode<br>(<a href="mailto:mn14098n@pace.edu">mn14098n@pace.edu</a>)<br />Developer/Tester<br>
     </td>
   </tr>
   <tr>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/dylan.jpg" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/dylan.jpg" width="200" height="350" style="object-fit: cover;">
       <br />Dylan Pereira<br>(<a href="mailto:dp46052n@pace.edu">dp46052n@pace.edu </a>)<br />Full Stack Developer<br>
     </td>
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/farham.png" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/farham.png" width="200" height="300" style="object-fit: cover;">
       <br />Farham Khademi<br />(<a href="mailto:fk61462n@pace.edu">fk61462n@pace.edu</a>)<br />Team Lead/Developer<br>
     </td> 
     <td align="center" valign="center" style="padding: 5px;">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/sharon.JPG" height="250" style="object-fit: cover;">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProfileImages/sharon.JPG" width="200" height="350" style="object-fit: cover;">
       <br />Sharon Dsouza<br />(<a href="mailto:sd37385n@pace.edu">sd37385n@pace.edu</a>)<br />Full Stack Developer<br>
     </td>
-  </tr>
+  </tr>
 </table>
 
 ***
