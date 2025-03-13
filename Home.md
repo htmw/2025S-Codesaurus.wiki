@@ -215,10 +215,10 @@ An AI-driven interactive novel where Users can become the master character and d
 ***
 
 ## Diagrams
-[Architecture Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Architecture%20Diagram%20.png)
-<br /> [ER-Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/ER-Diagram.png)
-<br /> [Context Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Context%20Diagram.pdf)
-<br /> [Sequence Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Copy%20of%20Quest%20Sequence%20Diagrams.drawio.png)
+1. [Architecture Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Architecture%20Diagram%20.png)
+<br />2. [ER-Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/ER-Diagram.png)
+<br />3. [Context Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Context%20Diagram.pdf)
+<br />4. [Sequence Diagram](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Copy%20of%20Quest%20Sequence%20Diagrams.drawio.png)
 
 
 
