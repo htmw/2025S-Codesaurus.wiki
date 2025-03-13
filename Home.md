@@ -248,7 +248,7 @@ An AI-driven interactive novel where Users can become the master character and d
 ***
 
 ## Product User Stories and Acceptance Criteria
- [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint%201/User%20Stories%20and%20Acceptance%20Criteria.pdf)
+ [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/User%20Stories%20and%20Acceptance%20Criteria.pdf)
 ## User Stories and Acceptance Criteria Sprint wise
 ### Sprint 1
  [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint%201/Userstory%20and%20Acceptance%20Criteria%20Sprintwise1.png)
