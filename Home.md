@@ -191,7 +191,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Sprint Planning
 ### Sprint 1
-1.[Watch Deliverable 1 Sprint Planning Video](https://youtu.be/Gjqy-_X6Eis) | [Click here to download mp4 file](https://github.com/htmw/2025S-Codesaurus/blob/2bcb0196f38b66333fb1e0277102552c238984dd/Documents/Videos/Quest_Sprint1_Retrospective.mp4)
+1.[Watch Deliverable 1 Sprint Planning Video](https://youtu.be/Gjqy-_X6Eis) | [Click here to download mp4 file](https://github.com/htmw/2025S-Codesaurus/blob/2bcb0196f38b66333fb1e0277102552c238984dd/Documents/Videos/Quest_Sprint1_Planning.mp4)
 
 ### Sprint 2
 ### Sprint 3
