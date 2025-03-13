@@ -157,7 +157,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Sprint 0
 
-0. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=cPiL4gttkJM) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Sprint_0_retrospective.mp4)
+0. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=cPiL4gttkJM) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint0_Presentation.mp4)
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Quest_Sprint1_Presentation.pdf)
 <br />0a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Codesaurus_Sprint%200.pdf)
 <br />0b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Codesaurus_Sprint%200.pptx)
