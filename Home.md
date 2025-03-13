@@ -7,14 +7,14 @@ These choices can:
 * Influence character relationships
 * Change story outcomes
 * Provoke ethical dilemmas
-* Unlock secret plots <br >
+* Unlock secret plots
 
 Quest tackles the challenges by using a gamified version of novel with simulations. It has the potential to make learning fun and engaging while boosting creativity and imagination.
 
 
 [Project Description as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/ProjectDescription/ProjectDescription.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/ProjectDescription/ProjectDescription.docx">Download Project Description as Word Document</a>
 
-<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/home-image.png" width="650" height="350" >
+<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/Designs/home-image.png" width="650" height="350">
 
 ***
 
@@ -96,8 +96,6 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
   </tr>
 </table>
 
-***
-
 ## Algorithms
 ## Databases
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
@@ -137,19 +135,15 @@ Quest tackles the challenges by using a gamified version of novel with simulatio
 
 ***
 
-<h2>Diagrams</h2>
+<h1>Diagrams</h1>
 
-<h3>Architecture Diagram</h3>
-<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Architecture_Diagram.png" alt="Architecture Diagram" width="600">
+<h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Architecture_Diagram.png" target="_blank">Architecture Diagram</a></h3>
 
-<h3>ER-Diagram</h3>
-<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/ER_Diagram.png" alt="ER Diagram" width="600">
+<h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/ER_Diagram.png" target="_blank">ER Diagram</a></h3>
 
-<h3>Context Diagram</h3>
-<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Context_Diagram.png" alt="ER Diagram" width="600">
+<h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Context_Diagram.png" target="_blank">Context Diagram</a></h3>
 
-<h3>Sequence Diagram</h3>
-<img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Sequence_Diagrams.png" alt="Sequence Diagram" width="600">
+<h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Diagrams/Sequence_Diagrams.png" target="_blank">Sequence Diagram</a></h3>
 
 ***
 
