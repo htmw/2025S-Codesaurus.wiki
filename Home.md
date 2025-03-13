@@ -2,15 +2,12 @@
 
 # Project Description
 Quest aims to be an interactive web-based platform to experience a novel, that allows users to dive into a thrilling world of imagination.
-Quest is intended to blend compelling storytelling with player agency. It allows readers to shape the narrative by making choices that directly impact the story's progression.<br>
+It is intended to blend compelling storytelling with player agency. Our platform allows readers to shape the narrative by making choices that directly impact the story's progression.<br>
 These choices can: 
 * Influence character relationships
 * Change story outcomes
 * Provoke ethical dilemmas
 * Unlock secret plots
-
-Quest tackles the challenges by using a gamified version of novel with simulations. It has the potential to make learning fun and engaging while boosting creativity and imagination.
-
 
 [Project Description as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/ProjectDescription/ProjectDescription.pdf) | <a id="raw-url" href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/ProjectDescription/ProjectDescription.docx">Download Project Description as Word Document</a>
 
@@ -155,7 +152,7 @@ An AI-driven interactive novel where Users can become the master character and d
 ### User Manual
 ### Deployment Manual
 ### API Documentation
-### AI master Technical Paper
+### Quest Technical Paper
 
 ***
 
@@ -178,7 +175,7 @@ An AI-driven interactive novel where Users can become the master character and d
 <br />0a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Presentation/Quest_Sprint0_Presentation.pdf)
 <br />0b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Presentation/Quest_Sprint0_Presentation.pptx)
 
-### Sprint Burndown Charts and Completed Tasks
+### Sprint Burndown Chart and Completed Tasks
 
 0. [Completed Tasks](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/BurndownChart_CompletedTasks/Sprint0-CompletedTasks.png)
 
@@ -190,7 +187,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Sprint 1
 
-### Sprint 1 Planning
+### Planning
 
 1. [Watch Deliverable 1 Sprint Planning Video](https://youtu.be/Gjqy-_X6Eis) | [Click here to download mp4 file](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint1_Planning.mp4)
 
@@ -202,21 +199,24 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### User Stories and Acceptance Criteria Sprintwise
 
-1. [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories_AcceptanceCriteria/UserStories-Sprintwise1.pdf) | [Download Sprint 1 User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories_AcceptanceCriteria/UserStories-Sprint1.xlsx)
+&nbsp;&nbsp;&nbsp;&nbsp;1a. [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories_AcceptanceCriteria/UserStories-Sprintwise1.pdf)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1b. [Download Sprint 1 User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories_AcceptanceCriteria/UserStories-Sprint1.xlsx)<br/>
 
 ### Application Test Cases
 
-1. [View Test Cases as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Application_TestCases/UserStories-TestCases.pdf) | [Download Sprint 1 User Stories and Test Cases a as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Application_TestCases/UserStories-TestCases.xlsx)
+&nbsp;&nbsp;&nbsp;&nbsp;1a. [View Test Cases as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Application_TestCases/UserStories-TestCases.pdf)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1b. [Download Sprint 1 User Stories and Test Cases a as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Application_TestCases/UserStories-TestCases.xlsx)
 
 ### Prototype and Source Code
 
-1a. [Link to Prototype](https://www.figma.com/design/Hs22L1Dah7ZG8npc6xU26J/Quest-AI?node-id=0-1&t=KmDr5299Db4jN1fP-0)
-1b. [Sprint 1 Front-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/main/frontend) | [Sprint 1 Back-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/main/Backend)
+&nbsp;&nbsp;&nbsp;&nbsp;1a. [Link to Prototype](https://www.figma.com/design/Hs22L1Dah7ZG8npc6xU26J/Quest-AI?node-id=0-1&t=KmDr5299Db4jN1fP-0)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1b. [Sprint 1 Front-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/main/frontend)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1c. [Sprint 1 Back-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/main/Backend)
 
-### Sprint Burndown Charts and Completed Tasks
+### Sprint Burndown Chart and Completed Tasks
 
-1a. [Sprint 1 Burndown Chart](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/BurndownChart_CompletedTasks/BurndownChart1.png)
-1b. [Sprint 1 Completed Tasks](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/BurndownChart_CompletedTasks/Sprint1CompletedTasks.png)
+&nbsp;&nbsp;&nbsp;&nbsp;1a. [Burndown Chart](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/BurndownChart_CompletedTasks/BurndownChart1.png)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1b. [Completed Tasks](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/BurndownChart_CompletedTasks/Sprint1CompletedTasks.png)
 
 ### Retrospective
 
@@ -236,7 +236,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Prototype and Source Code
 
-### Sprint Burndown Charts and Completed Tasks
+### Sprint Burndown Chart and Completed Tasks
 
 ### Retrospective
 
@@ -255,7 +255,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Prototype and Source Code
 
-### Sprint Burndown Charts and Completed Tasks
+### Sprint Burndown Chart and Completed Tasks
 
 ### Retrospective
 
