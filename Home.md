@@ -252,7 +252,7 @@ An AI-driven interactive novel where Users can become the master character and d
  [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/ProductBacklog.pdf) | [Download Product Backlog as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/ProductBacklog.xlsx)
 ## User Stories and Acceptance Criteria Sprintwise
 ### Sprint 1
- [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories-Sprintwise1.pdf) | [Download Sprint 1 User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories-Sprintwise1.xlsx)
+ [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories-Sprintwise1.pdf) | [Download Sprint 1 User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories-Sprint1.xlsx)
 
 
 
