@@ -175,7 +175,7 @@ An AI-driven interactive novel where Users can become the master character and d
 <br />0a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Presentation/Quest_Sprint0_Presentation.pdf)
 <br />0b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Presentation/Quest_Sprint0_Presentation.pptx)
 
-### Sprint Burndown Chart and Completed Tasks
+### Completed Tasks
 
 0. [Completed Tasks](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/BurndownChart_CompletedTasks/Sprint0-CompletedTasks.png)
 
