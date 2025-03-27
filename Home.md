@@ -171,9 +171,9 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Presentations
 
-0. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=cPiL4gttkJM) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint0_Presentation.mp4)
-<br />0a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Presentation/Quest_Sprint0_Presentation.pdf)
-<br />0b. [Download Deliverable 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Presentation/Quest_Sprint0_Presentation.pptx)
+0. [Watch Sprint 0 Presentation Video](https://www.youtube.com/watch?v=cPiL4gttkJM) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint0_Presentation.mp4)
+<br />0a. [View Sprint 0 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Presentation/Quest_Sprint0_Presentation.pdf)
+<br />0b. [Download Sprint 0 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint0/Presentation/Quest_Sprint0_Presentation.pptx)
 
 ### Completed Tasks
 
@@ -189,22 +189,22 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Planning
 
-1. [Watch Deliverable 1 Sprint Planning Video](https://youtu.be/Gjqy-_X6Eis) | [Click here to download mp4 file](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint1_Planning.mp4)
+1. [Watch Sprint 1 Sprint Planning Video](https://youtu.be/Gjqy-_X6Eis) | [Click here to download mp4 file](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint1_Planning.mp4)
 
 ### Presentations (Sprint Reviews)
 
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=VMSrfIfPSXc) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint1_Presentation.mp4)
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Presentation/Quest_Sprint1_Presentation.pdf)
-<br />1b. [Download Deliverable 1 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Presentation/Quest_Sprint1_Presentation.pptx)
+1. [Watch Sprint 1 Presentation Video](https://www.youtube.com/watch?v=VMSrfIfPSXc) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint1_Presentation.mp4)
+<br />1a. [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Presentation/Quest_Sprint1_Presentation.pdf)
+<br />1b. [Download Sprint 1 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Presentation/Quest_Sprint1_Presentation.pptx)
 
 ### User Stories and Acceptance Criteria Sprintwise
 
-&nbsp;&nbsp;&nbsp;&nbsp;1a. [View User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories_AcceptanceCriteria/UserStories-Sprintwise1.pdf)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1a. [View Sprint 1 User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories_AcceptanceCriteria/UserStories-Sprintwise1.pdf)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;1b. [Download Sprint 1 User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/UserStories_AcceptanceCriteria/UserStories-Sprint1.xlsx)<br/>
 
 ### Application Test Cases
 
-&nbsp;&nbsp;&nbsp;&nbsp;1a. [View Test Cases as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Application_TestCases/UserStories-TestCases.pdf)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1a. [View Sprint 1 Test Cases as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Application_TestCases/UserStories-TestCases.pdf)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;1b. [Download Sprint 1 User Stories and Test Cases a as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/Application_TestCases/UserStories-TestCases.xlsx)
 
 ### Prototype and Source Code
@@ -215,7 +215,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Sprint Burndown Chart and Completed Tasks
 
-&nbsp;&nbsp;&nbsp;&nbsp;1a. [Burndown Chart](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/BurndownChart_CompletedTasks/BurndownChart1.png)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;1a. [Sprint 1 Burndown Chart](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/BurndownChart_CompletedTasks/BurndownChart1.png)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;1b. [Completed Tasks](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint1/BurndownChart_CompletedTasks/Sprint1CompletedTasks.png)
 
 ### Retrospective
