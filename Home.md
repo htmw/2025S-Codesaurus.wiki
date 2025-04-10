@@ -228,11 +228,11 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Planning
 
-2. [Watch Sprint 2 Sprint Planning Video]() | [Click here to download mp4 file](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint2_Planning.mp4)
+2. [Watch Sprint 2 Sprint Planning Video](https://www.youtube.com/watch?v=WhMsKf3_pKU) | [Click here to download mp4 file](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint2_Planning.mp4)
 
 ### Presentations (Sprint Reviews)
 
-2. [Watch Sprint 2 Presentation Video]() | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint2_Presentation.mp4)
+2. [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=2Xzpqx5l3cM) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint2_Presentation.mp4)
 <br />2a. [View Sprint 2 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/Presentation/Quest_Sprint2_Presentation.pdf)
 <br />2b. [Download Sprint 2 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/Presentation/Quest_Sprint2_Presentation.pptx)
 
@@ -259,7 +259,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Retrospective
 
-2. [Watch Sprint 2 Retrospective Video]() | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint2_Retrospective.mp4)
+2. [Watch Sprint 2 Retrospective Video](https://www.youtube.com/watch?v=Pd1eQ8kWv9c) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint2_Retrospective.mp4)
 
 ***
 
