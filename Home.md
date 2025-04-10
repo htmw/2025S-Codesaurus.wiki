@@ -248,7 +248,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Prototype and Source Code
 
-&nbsp;&nbsp;&nbsp;&nbsp;2a. [Link to Prototype](https://www.figma.com/design/Hs22L1Dah7ZG8npc6xU26J/Quest-AI?node-id=0-1&t=KmDr5299Db4jN1fP-0)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2a. [Link to Prototype](https://www.youtube.com/watch?v=2Xzpqx5l3cM&t=1h5m37s)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;2b. [Sprint 2 Front-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/main/frontend)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;2c. [Sprint 2 Back-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/main/Backend)
 
