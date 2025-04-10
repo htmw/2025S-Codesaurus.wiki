@@ -238,8 +238,8 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### User Stories and Acceptance Criteria Sprintwise
 
-&nbsp;&nbsp;&nbsp;&nbsp;2a. [View Sprint 2 User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/UserStories_AcceptanceCriteria/UserStories-Sprintwise1.pdf)<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;2b. [Download Sprint 2 User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/UserStories_AcceptanceCriteria/UserStories-Sprint1.xlsx)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2a. [View Sprint 2 User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/UserStories_AcceptanceCriteria/Sprint2-UserStories.pdf)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2b. [Download Sprint 2 User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/UserStories_AcceptanceCriteria/Sprint2-UserStories.xlsx)<br/>
 
 ### Application Test Cases
 
