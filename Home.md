@@ -226,20 +226,40 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Sprint 2
 
-### Sprint 2 Planning
+### Planning
+
+2. [Watch Sprint 2 Sprint Planning Video]() | [Click here to download mp4 file](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint2_Planning.mp4)
 
 ### Presentations (Sprint Reviews)
 
+2. [Watch Sprint 2 Presentation Video]() | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint2_Presentation.mp4)
+<br />2a. [View Sprint 2 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/Presentation/Quest_Sprint2_Presentation.pdf)
+<br />2b. [Download Sprint 2 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/Presentation/Quest_Sprint2_Presentation.pptx)
+
 ### User Stories and Acceptance Criteria Sprintwise
+
+&nbsp;&nbsp;&nbsp;&nbsp;2a. [View Sprint 2 User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/UserStories_AcceptanceCriteria/UserStories-Sprintwise1.pdf)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2b. [Download Sprint 2 User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/UserStories_AcceptanceCriteria/UserStories-Sprint1.xlsx)<br/>
 
 ### Application Test Cases
 
+&nbsp;&nbsp;&nbsp;&nbsp;2a. [View Sprint 2 Test Cases as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/UserStories_AcceptanceCriteria/Sprint2-UserStories.pdf)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2b. [Download Sprint 2 User Stories and Test Cases a as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/UserStories_AcceptanceCriteria/Sprint2-UserStories.xlsx)
+
 ### Prototype and Source Code
+
+&nbsp;&nbsp;&nbsp;&nbsp;2a. [Link to Prototype](https://www.figma.com/design/Hs22L1Dah7ZG8npc6xU26J/Quest-AI?node-id=0-1&t=KmDr5299Db4jN1fP-0)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2b. [Sprint 2 Front-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/main/frontend)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2c. [Sprint 2 Back-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/main/Backend)
 
 ### Sprint Burndown Chart and Completed Tasks
 
+&nbsp;&nbsp;&nbsp;&nbsp;2a. [Sprint 2 Burndown Chart](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/BurndownChart_CompletedTasks/BurndownChart.png)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;2b. [Completed Tasks](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint2/BurndownChart_CompletedTasks/Sprint2-Complete-Not.pdf)
+
 ### Retrospective
 
+2. [Watch Sprint 2 Retrospective Video]() | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Quest_Sprint2_Retrospective.mp4)
 
 ***
 
