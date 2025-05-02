@@ -265,7 +265,9 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Sprint 3
 
-### Sprint 3 Planning
+### Planning
+
+2. [Watch Sprint 3 Sprint Planning Video](https://youtu.be/NhXHsH7mqsQ) | [Click here to download mp4 file](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Sprint3-Recordings/Quest_Sprint3_Planning.mp4)
 
 ### Presentations (Sprint Reviews)
 
