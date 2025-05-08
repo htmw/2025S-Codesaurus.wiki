@@ -287,7 +287,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Prototype and Source Code
 
-&nbsp;&nbsp;&nbsp;&nbsp;3a. [Link to Prototype]()<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3a. [Link to Prototype](https://youtu.be/d6yMG30LYsQ&t=41m43s)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;3b. [Sprint 3 Front-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/main/frontend)<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;3c. [Sprint 3 Back-End Source Code](https://github.com/htmw/2025S-Codesaurus/blob/main/Backend)
 
