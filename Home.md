@@ -82,6 +82,10 @@ These choices can:
       <br />Express
     </td>
     <td align="center" valign="center">
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/express.png" title="Express" alt="Express" height="70"/>
+      <br />Amazon S3 
+    </td>
+    <td align="center" valign="center">
       <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/openai.png" title="OpenAi API" alt="OpenAI" CSS" height="70"/>
       <br />OpenAI
     </td>
@@ -120,7 +124,7 @@ These choices can:
       <br />GitHub
     </td>
     <td align="center" valign="center">
-      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/jira.png" title="Jira" alt="Jira" height="70" />
+      <img src="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Images/ProgrammingLanguages/s3.png" title="Jira" alt="Jira" height="70" />
       <br />Jira
     </td>
     <td align="center" valign="center">
