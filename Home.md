@@ -272,18 +272,18 @@ An AI-driven interactive novel where Users can become the master character and d
 ### Presentations (Sprint Reviews)
 
 3. [Watch Sprint 3 Presentation Video](https://youtu.be/d6yMG30LYsQ) | [Click here to download mp4 File]()
-<br />3a. [View Sprint 3 Presentation Slides as PDF]()
-<br />3b. [Download Sprint 3 Presentation Slides as PowerPoint]()
+<br />3a. [View Sprint 3 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint3/Presentation/Quest_Sprint3_Presentation.pptx.pdf)
+<br />3b. [Download Sprint 3 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint3/Presentation/Quest_Sprint3_Presentation.pptx)
 
 ### User Stories and Acceptance Criteria Sprintwise
 
-&nbsp;&nbsp;&nbsp;&nbsp;3a. [View Sprint 3 User Stories and Acceptance Criteria Spreadsheet as PDF]()<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;3b. [Download Sprint 3 User Stories and Acceptance Criteria as Excel Workbook]()<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3a. [View Sprint 3 User Stories and Acceptance Criteria Spreadsheet as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint3/UserStories_AcceptanceCriteria/Sprint3-UserStories-SprintBacklog.pdf)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3b. [Download Sprint 3 User Stories and Acceptance Criteria as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint3/UserStories_AcceptanceCriteria/Sprint3-UserStories-SprintBacklog.xlsx)<br/>
 
 ### Application Test Cases
 
-&nbsp;&nbsp;&nbsp;&nbsp;3a. [View Sprint 3 Test Cases as PDF]()<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;3b. [Download Sprint 3 User Stories and Test Cases a as Excel Workbook]()
+&nbsp;&nbsp;&nbsp;&nbsp;3a. [View Sprint 3 Test Cases as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint3/Application_TestCases/Sprint3UserStories-TestCases.pdf)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3b. [Download Sprint 3 User Stories and Test Cases a as Excel Workbook](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint3/Application_TestCases/Sprint3UserStories-TestCases.xlsx)
 
 ### Prototype and Source Code
 
@@ -293,8 +293,8 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Sprint Burndown Chart and Completed Tasks
 
-&nbsp;&nbsp;&nbsp;&nbsp;3a. [Sprint 3 Burndown Chart]()<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;3b. [Completed Tasks]()
+&nbsp;&nbsp;&nbsp;&nbsp;3a. [Sprint 3 Burndown Chart](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint3/BurndownChart_CompletedTasks/Sprint3-BurndownChart.png)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3b. [Completed Tasks](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint3/BurndownChart_CompletedTasks/Sprint3-UserStories-Completed_NotCompleted.pdf)
 
 ### Retrospective
 
