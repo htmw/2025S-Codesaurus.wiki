@@ -271,7 +271,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Presentations (Sprint Reviews)
 
-3. [Watch Sprint 3 Presentation Video](https://youtu.be/d6yMG30LYsQ) | [Click here to download mp4 File]()
+3. [Watch Sprint 3 Presentation Video](https://youtu.be/d6yMG30LYsQ) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Sprint3-Recordings/sprint3-presentation.mp4)
 <br />3a. [View Sprint 3 Presentation Slides as PDF](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint3/Presentation/Quest_Sprint3_Presentation.pptx.pdf)
 <br />3b. [Download Sprint 3 Presentation Slides as PowerPoint](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Sprint3/Presentation/Quest_Sprint3_Presentation.pptx)
 
@@ -298,7 +298,7 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ### Retrospective
 
-3. [Watch Sprint 3 Retrospective Video](https://youtu.be/3wv8slBwnKI) | [Click here to download mp4 File]()
+3. [Watch Sprint 3 Retrospective Video](https://youtu.be/3wv8slBwnKI) | [Click here to download mp4 File](https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Videos/Sprint3-Recordings/sprint3-retrospective.mp4)
 
 ***
 
