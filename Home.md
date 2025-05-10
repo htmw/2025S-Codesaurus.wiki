@@ -153,8 +153,8 @@ These choices can:
 An AI-driven interactive novel where Users can become the master character and dynamically influence the story with unlimited choices. Using a dice roll to determine the success or failure of each user interaction, with the outcome shaping the progression of the narrative.
 
 ## Application Manuals
-<h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/2025S-Codesaurus_Deployment_Manual.docx" target="_blank">User Manual</a></h3>
-<h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/2025S-Codesaurus_User_Manual.docx" target="_blank">Deployment Manual</a></h3>
+<h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/2025S-Codesaurus_User_Deploy_Manual.pdf" target="_blank">User Manual</a></h3>
+<h3><a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/2025S-Codesaurus_User_Deploy_Manual.pdf" target="_blank">Deployment Manual</a></h3>
 <h3>
 <a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/API_DOC.xlsx" target="_blank">API Documentation</a>
 </h3>
