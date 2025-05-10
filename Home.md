@@ -154,9 +154,13 @@ An AI-driven interactive novel where Users can become the master character and d
 
 ## Application Manuals
 ### User Manual
+<a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/2025S-Codesaurus_Deployment_Manual.docx" target="_blank">User Manual</a>
 ### Deployment Manual
+<a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/2025S-Codesaurus_User_Manual.docx" target="_blank">Deployment Manual</a>
 ### API Documentation
+<a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/API_DOC.xlsx" target="_blank">API Documentation</a>
 ### Quest Technical Paper
+<a href="https://github.com/htmw/2025S-Codesaurus/blob/master/Documents/Manuals/Technical_Paper.pdf" target="_blank">Technical Paper</a>
 
 ***
 
